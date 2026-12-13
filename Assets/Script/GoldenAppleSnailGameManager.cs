@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class GoldenAppleSnailGameManager : MonoBehaviour
 {
@@ -25,6 +26,8 @@ public class GoldenAppleSnailGameManager : MonoBehaviour
 
     void Start()
     {
+        InputAction attack = InputSystem.actions.FindAction("Attack");
+        attack.Enable();
         //read mission detail from MissionDataScript
         targetNeeded = MissionDataScript.requiredAmount;
         timeLimited = MissionDataScript.timeLimit;

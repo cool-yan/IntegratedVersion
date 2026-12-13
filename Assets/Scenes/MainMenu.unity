@@ -11191,7 +11191,7 @@ MonoBehaviour:
   playerLevel: 0
   requiredAmount: 10
   timeLimit: 180
-  sceneToStart: 5
+  sceneToStart: 1
   mainMenuCs: {fileID: 2118271620}
 --- !u!4 &1404247212
 Transform:
